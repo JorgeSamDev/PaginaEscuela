@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/siu.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="img/Logo2.png" type="image/x-icon">
+    <script src="script.js" defer></script>
+    <script src="script2.js" defer></script>
+    <script src="script3.js" defer></script>
+    <script src="script4.js" defer></script>
+    <script src="script5.js" defer></script>
+
+    <title>Quienes Somos</title>
+</head>
+<body>
+    <header id="Contac">
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="quienes.html">Quienes somos</a>
+        <a href="OfertaA.html">Oferta académica</a>
+        <a href="Galeria.html">Galeria</a>
+        <a href="#Comentarios">Comentarios</a>
+        <div class="dropdown">
+            <a class="dropbtn">Planteles</a>
+            <div class="dropdown-content">
+              <a href="Plantel1.html">Plantel 1</a>
+              <a href="Plantel2.html">Plantel 2</a>
+              <a href="Plantel3.html">Plantel 3</a>
+          </div>
+        </div>
+        <a href="Contacto.html">Contacto</a>
+            <div class="LOGOS">
+                <a href="index.html"><img class="logoss" src="img/Logo2.png" alt="No imagen"></a>
+                <a href="index.html"><img class="logoss" src="img/LOGOISIMA.png" alt="No imagen"></a>
+            </div>
+        </nav>
+    </header>
+    <section>
+        <div class="carousel">
+          <div class="carousel-slide active" style="background-image: url('img/CarreraT.jpg');">
+            <div class="dark-overlay"></div>
+            <a href="#licenciatura" class="slide-btn">Licenciaturas</a>
+          </div>
+          <div class="carousel-slide" style="background-image: url('img/Maestria.jpg');">
+            <div class="dark-overlay"></div>
+            <a href="#maestria" class="slide-btn">Maestrías</a>
+          </div>
+          <div class="carousel-slide" style="background-image: url('img/Doctorado.jpg');">
+            <div class="dark-overlay"></div>
+            <a href="#doctorado" class="slide-btn">Doctorados</a>
+          </div>
+          <div class="carousel-slide" style="background-image: url('img/Licenciatura.jpg');">
+            <div class="dark-overlay"></div>
+            <a href="#carrera-tecnica" class="slide-btn">Carreras Técnicas</a>
+          </div>
+      
+          <div class="carousel-overlay">
+            <h1>Bienvenido</h1>
+            <p>Explora nuestras Especialidades</p>
+          </div>
+      
+          <button class="carousel-btn prev" onclick="prevSlide()">&#10094;</button>
+          <button class="carousel-btn next" onclick="nextSlide()">&#10095;</button>
+        </div>
+      </section>
+        <section id="licenciatura">
+            <div class="titulo">
+                <h1>LIcenciaturas</h1>
+              </div>
+            <div class="conte">
+                <div class="botonconte">
+                    <button class="btn" onclick="showLInfo(1)">LATI</button>
+                    <button class="btn" onclick="showLInfo(2)">LCC</button>
+                    <button class="btn" onclick="showLInfo(3)">LG</button>
+                    <button class="btn" onclick="showLInfo(4)">LDCG</button>
+                    <button class="btn" onclick="showLInfo(5)">ISC</button>
+                    <button class="btn" onclick="showLInfo(6)">LCO</button>
+                    <button class="btn" onclick="showLInfo(7)">LGO</button>
+                </div>
+                <div class="info-conte">
+                    <h3>Conoce nuestras Licenciaturas</h3>
+                    <p id="info-text">Explora cada una de nuestras licenciaturas diseñadas para formar profesionales altamente capacitados. Cada programa incluye información detallada sobre el perfil de la carrera, habilidades clave, materias de especialización, requisitos de ingreso e imágenes ilustrativas para brindarte una visión completa de lo que ofrecemos.
+                        Selecciona la opción que más te interese y descubre todo lo que puedes lograr con nosotros.
+                        </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="maestria">
+            <div class="titulo">
+                <h1>Maestrias</h1>
+              </div>
+            <div class="conte">
+                <div class="botonconte">
+                    <button class="btn" onclick="showMInfo(1)">MCO</button>
+                    <button class="btn" onclick="showMInfo(2)">MA</button>
+                    <button class="btn" onclick="showMInfo(3)">MFD</button>
+                    <button class="btn" onclick="showMInfo(4)">MF</button>
+                    <button class="btn" onclick="showMInfo(5)">MSC</button>
+                </div>
+                <div class="info-conte">
+                    <h3>Conoce nuestras Maestrias</h3>
+                    <p id="info-text2">Te invitamos a conocer nuestras maestrías, programas educativos diseñados para llevar tu conocimiento y habilidades al siguiente nivel. Cada maestría está estructurada para ofrecerte una formación integral, con contenidos avanzados, enfoques innovadores y la posibilidad de especializarte en áreas clave. Cada opción incluye detalles sobre el plan de estudios, habilidades profesionales, requisitos de acceso e imágenes representativas para proporcionarte una visión clara y completa.
+                        Selecciona la maestría que más se ajuste a tus objetivos y da el siguiente paso hacia tu futuro profesional.</p>
+                </div>
+            </div>
+        </section>
+
+      <section id="doctorado">
+        <div class="titulo">
+            <h1>Doctorados</h1>
+          </div>
+        <div class="conte">
+            <div class="botonconte">
+                <button class="btn" onclick="showDInfo(1)">DE</button>
+                <button class="btn" onclick="showDInfo(2)">DEO</button>
+                <button class="btn" onclick="showDInfo(3)">DA</button>
+            </div>
+            <div class="info-conte">
+                <h3>Explora nuestros Programas de Doctorado</h3>
+                <p id="info-text3">Te presentamos nuestros programas de doctorado, diseñados para aquellos que buscan profundizar en su área de conocimiento y convertirse en líderes en su campo. Cada doctorado ofrece una formación rigurosa, acompañada de un enfoque investigativo de vanguardia que te permitirá contribuir al avance del saber y la innovación. Descubre los detalles de cada programa, que incluyen el plan de estudios, las competencias a desarrollar y los requisitos de admisión.
+                    Elige el doctorado que impulse tu carrera académica y profesional hacia nuevas alturas.</p>
+            </div>
+        </div>
+    </section>
+
+      <section id="carrera-tecnica">
+        <div class="titulo">
+            <h1>Carrera Tecnica</h1>
+          </div>
+        <div class="conte">
+            <div class="botonconte">
+                <button class="btn" onclick="showCInfo(1)">CHEF</button>
+            </div>
+            <div class="info-conte">
+                <h3>Carrera Técnica en Gastronomía - Chef Profesional</h3>
+                <p id="info-text4">Te invitamos a descubrir nuestra Carrera Técnica en Gastronomía, que te preparará para convertirte en un chef profesional con habilidades culinarias excepcionales. Este programa está diseñado para ofrecer una formación práctica y técnica de alta calidad, combinando conocimientos sobre técnicas de cocina, nutrición, seguridad alimentaria y gestión de cocina. Al finalizar, contarás con las competencias necesarias para destacar en el mundo gastronómico, creando experiencias culinarias memorables.
+                    Explora todos los detalles del programa, incluyendo las materias, habilidades adquiridas y los requisitos para ser parte de esta experiencia formativa única.</p>
+            </div>
+        </div>
+    </section>
+      
+    <footer>
+        <p>&copy; By JSam</p>
+      </footer>
+</body>
+</html>
